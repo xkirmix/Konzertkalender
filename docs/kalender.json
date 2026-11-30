@@ -1,261 +1,269 @@
 {
-  "erstellt": "2026-11-26T14:50+01:00",
+  "erstellt": "2026-11-30T16:22+01:00",
   "wochenende": {
-    "von": "2026-11-26",
-    "bis": "2026-11-28"
+    "von": "2026-12-03",
+    "bis": "2026-12-05"
   },
   "abende": {
-    "2026-11-26": [
+    "2026-12-03": [
       {
         "club": "Rössli",
-        "titel": "Tight Finks – Rockin‘ Rössli – Vol. 5 Support; The Melmacs, Afterparty with DJ Mischeria",
-        "beginn": "2026-11-26T20:00+01:00",
-        "datum": "2026-11-26",
-        "art": "konzert",
-        "genres": [
-          "Powerpop",
-          "Punk"
-        ],
-        "link": "https://www.souslepont-roessli.ch/events/tight-finks-rockin-roessli-vol-5-support-the-melmacs/"
-      },
-      {
-        "club": "Rössli",
-        "titel": "Afterparty with DJ Mischeria",
-        "beginn": "2026-11-26T23:30+01:00",
-        "datum": "2026-11-26",
+        "titel": "Patchwork – Sassy J, Fatima",
+        "beginn": "2026-12-03T21:00+01:00",
+        "datum": "2026-12-03",
         "art": "party",
         "genres": [
-          "60s",
-          "70s",
-          "80s"
+          "Funk",
+          "House",
+          "R'n'B"
         ],
-        "link": "https://www.souslepont-roessli.ch/events/afterparty-with-dj-mischeria/"
+        "link": "https://www.souslepont-roessli.ch/events/patchwork-sassy-j-fatima/"
       },
       {
         "club": "Cafete",
         "titel": "Tanzbär",
-        "beginn": "2026-11-26T23:30+01:00",
-        "datum": "2026-11-26",
+        "beginn": "2026-12-03T23:30+01:00",
+        "datum": "2026-12-03",
         "art": "party",
         "genres": [
-          "Organic House",
-          "Minimal",
-          "Deep Tech"
+          "Techno",
+          "Acid"
         ],
         "link": "https://cafete.ch/"
-      },
-      {
-        "club": "Café Kairo",
-        "titel": "AUSVERKAUFT – The Monsters Plattentaufe / Support: Andreas Trash Band",
-        "beginn": "2026-11-26T21:00+01:00",
-        "datum": "2026-11-26",
-        "art": "konzert",
-        "genres": [
-          "Punk",
-          "Garage",
-          "Rock"
-        ],
-        "link": "https://www.cafe-kairo.ch/programm"
-      }
-    ],
-    "2026-11-27": [
-      {
-        "club": "Dachstock",
-        "titel": "Double Trouble",
-        "beginn": "2026-11-27T23:00+01:00",
-        "datum": "2026-11-27",
-        "art": "party",
-        "genres": [
-          "Reggaeton",
-          "Trance",
-          "HipHop"
-        ],
-        "link": "https://dachstock.ch/events/27-11-2026-double-trouble"
-      },
-      {
-        "club": "Gaskessel",
-        "titel": "Julian Brown & Eva Leandra",
-        "beginn": "2026-11-27T20:00+01:00",
-        "datum": "2026-11-27",
-        "art": "konzert",
-        "genres": [
-          "Singer-Songwriter",
-          "Wohnzimmerkonzert"
-        ],
-        "link": "https://gaskessel.ch/programm/julian-brown-eva-leandra/"
-      },
-      {
-        "club": "ISC",
-        "titel": "The Monsters – Bern-In-Hell Tour",
-        "beginn": "2026-11-27T20:00+01:00",
-        "datum": "2026-11-27",
-        "art": "konzert",
-        "genres": [
-          "Garage Rock",
-          "Trash Punk",
-          "Rockabilly"
-        ],
-        "link": "https://isc-club.ch/programm/the-monsters-bern-in-hell-tour/"
-      },
-      {
-        "club": "ISC",
-        "titel": "NullNull – Die 00er Jahre Disco",
-        "beginn": "2026-11-27T23:00+01:00",
-        "datum": "2026-11-27",
-        "art": "party",
-        "genres": [
-          "Pop",
-          "Hip Hop",
-          "Electroclash"
-        ],
-        "link": "https://isc-club.ch/programm/nullnull-2/"
-      },
-      {
-        "club": "Cafete",
-        "titel": "Cafete Wave Night",
-        "beginn": "2026-11-27T22:00+01:00",
-        "datum": "2026-11-27",
-        "art": "party",
-        "genres": [
-          "Lo-Fi Minimal Wave",
-          "Acid Eurodance",
-          "Cold House Wave"
-        ],
-        "link": "https://cafete.ch/"
-      },
-      {
-        "club": "Bad Bonn",
-        "titel": "Soybomb, Cedric Blaser, Bürgerkratiepiano",
-        "beginn": "2026-11-27T20:30+01:00",
-        "datum": "2026-11-27",
-        "art": "konzert",
-        "genres": [
-          "Indie",
-          "Prog",
-          "Psych"
-        ],
-        "link": "https://club.badbonn.ch/archive/2026/soybomb-cedric-blaser"
-      },
-      {
-        "club": "Nouveau Monde",
-        "titel": "Black Metal Friday #84 : Mourir + bleak (Vernissage) + Molasse",
-        "beginn": "2026-11-27T20:30+01:00",
-        "datum": "2026-11-27",
-        "art": "konzert",
-        "genres": [
-          "Metal"
-        ],
-        "link": "https://www.nouveaumonde.ch/agenda/full-metal-84/"
-      }
-    ],
-    "2026-11-28": [
-      {
-        "club": "Dachstock",
-        "titel": "Darkside",
-        "beginn": "2026-11-28T23:00+01:00",
-        "datum": "2026-11-28",
-        "art": "party",
-        "genres": [
-          "Drum and Bass"
-        ],
-        "link": "https://dachstock.ch/events/28-11-2026-darkside"
-      },
-      {
-        "club": "Gaskessel",
-        "titel": "Zero Zero",
-        "beginn": "2026-11-28T23:00+01:00",
-        "datum": "2026-11-28",
-        "art": "party",
-        "genres": [
-          "2000er Smash HIts"
-        ],
-        "link": "https://gaskessel.ch/programm/zero-zero-nov-26/"
-      },
-      {
-        "club": "ISC",
-        "titel": "Golden Tolerdance – DIVA NIGHT",
-        "beginn": "2026-11-28T22:00+01:00",
-        "datum": "2026-11-28",
-        "art": "party",
-        "genres": [
-          "Hits aus allen Dekaden"
-        ],
-        "link": "https://isc-club.ch/programm/golden-tolerdance-diva-night/"
-      },
-      {
-        "club": "Cafete",
-        "titel": "Jamaican Roots Culture #53",
-        "beginn": "2026-11-28T23:00+01:00",
-        "datum": "2026-11-28",
-        "art": "party",
-        "genres": [
-          "Rootse Reggae & Dub",
-          "Early Reggae & Rocksteady",
-          "Ska"
-        ],
-        "link": "https://cafete.ch/"
-      },
-      {
-        "club": "Café Kairo",
-        "titel": "Neoangin aka Jim Avignon + Taranja Wu",
-        "beginn": "2026-11-28T21:00+01:00",
-        "datum": "2026-11-28",
-        "art": "konzert",
-        "genres": [
-          "Pop",
-          "Electronic",
-          "Singer-Songwriter"
-        ],
-        "link": "https://www.cafe-kairo.ch/programm"
       },
       {
         "club": "PROGR Aula",
-        "titel": "Kammerorchester Neufeld Bern – Bachtók",
-        "beginn": "2026-11-28T19:30+01:00",
-        "datum": "2026-11-28",
+        "titel": "Nouvel Ensemble Contemporain (NEC) - SOUFFLE PLUS FORT !",
+        "beginn": "2026-12-03T20:00+01:00",
+        "datum": "2026-12-03",
+        "art": "konzert",
+        "genres": [],
+        "link": "https://www.progr.ch/de/agenda/nouvel-ensemble-contemporain-nec-souffle-plus-fort-8405/"
+      }
+    ],
+    "2026-12-04": [
+      {
+        "club": "Dachstock",
+        "titel": "REIMEMONSTER TOUR 2026",
+        "beginn": "2026-12-04T21:00+01:00",
+        "datum": "2026-12-04",
         "art": "konzert",
         "genres": [
-          "Klassik"
+          "Hip Hop",
+          "Rap"
         ],
-        "link": "https://www.progr.ch/de/agenda/kammerorchester-neufeld-bern-bachtok-8754/"
+        "link": "https://dachstock.ch/events/04-12-2026-afrob-ferris-mc"
       },
       {
-        "club": "Sonarraum U64 (PROGR)",
-        "titel": "Jazzwerkstatt presents: Keenan Ahrends 4tet",
-        "beginn": "2026-11-28T21:00+01:00",
-        "datum": "2026-11-28",
+        "club": "Gaskessel",
+        "titel": "Bon Jour (AT)",
+        "beginn": "2026-12-04T20:00+01:00",
+        "datum": "2026-12-04",
+        "art": "konzert",
+        "genres": [
+          "Psychedelic-Funk",
+          "Surf-Rock",
+          "Indie"
+        ],
+        "link": "https://gaskessel.ch/programm/bon-jour/"
+      },
+      {
+        "club": "Gaskessel",
+        "titel": "Back to the Roots",
+        "beginn": "2026-12-04T21:00+01:00",
+        "datum": "2026-12-04",
+        "art": "konzert",
+        "genres": [
+          "Oldiesdiscobeats"
+        ],
+        "link": "https://gaskessel.ch/programm/back-to-the-roots-dez-26/"
+      },
+      {
+        "club": "ISC",
+        "titel": "80ies – Sweet Dreams Club",
+        "beginn": "2026-12-04T22:00+01:00",
+        "datum": "2026-12-04",
+        "art": "party",
+        "genres": [
+          "New Wave",
+          "Gothic",
+          "Pop"
+        ],
+        "link": "https://isc-club.ch/programm/80ies/"
+      },
+      {
+        "club": "Cafete",
+        "titel": "Rap ir Cafete by Gschächnütschlimmers",
+        "beginn": "2026-12-04T23:00+01:00",
+        "datum": "2026-12-04",
+        "art": "party",
+        "genres": [
+          "Rap"
+        ],
+        "link": "https://cafete.ch/"
+      },
+      {
+        "club": "Café Kairo",
+        "titel": "Gans Sauvage",
+        "beginn": "2026-12-04T21:00+01:00",
+        "datum": "2026-12-04",
+        "art": "konzert",
+        "genres": [
+          "Psych",
+          "Folk",
+          "Rock"
+        ],
+        "link": "https://www.cafe-kairo.ch/programm"
+      },
+      {
+        "club": "PROGR Atelier 363",
+        "titel": "UMS'nJIP - X-mas SONGS",
+        "beginn": "2026-12-04T20:00+01:00",
+        "datum": "2026-12-04",
+        "art": "konzert",
+        "genres": [
+          "Electronic",
+          "Ambient"
+        ],
+        "link": "https://www.progr.ch/de/agenda/ums-njip-x-mas-songs-8873/"
+      },
+      {
+        "club": "Atelier 363 (PROGR)",
+        "titel": "UMS’nJIP – X-mas SONGS – Atelierkonzert",
+        "beginn": "2026-12-04T20:00+01:00",
+        "datum": "2026-12-04",
+        "art": "konzert",
+        "genres": [
+          "Electronic",
+          "Ambient"
+        ],
+        "link": "https://www.progr.ch/de/agenda/ums-njip-x-mas-songs-atelierkonzert-8641/"
+      },
+      {
+        "club": "Bad Bonn",
+        "titel": "Knöppel, Jack Stoiker",
+        "beginn": "2026-12-04T21:00+01:00",
+        "datum": "2026-12-04",
         "art": "konzert",
         "genres": [
           "Jazz",
           "Improvisation"
         ],
-        "link": "https://www.progr.ch/de/agenda/jazzwerkstatt-presents-keenan-ahrends-4tet-8697/"
-      },
-      {
-        "club": "Bad Bonn",
-        "titel": "E-L-R, Abraham",
-        "beginn": "2026-11-28T21:00+01:00",
-        "datum": "2026-11-28",
-        "art": "konzert",
-        "genres": [
-          "Doom",
-          "Drone",
-          "Metal"
-        ],
-        "link": "https://club.badbonn.ch/archive/2026/e-l-r-abraham"
+        "link": "https://club.badbonn.ch/archive/2026/knoppel-jack-stoiker"
       },
       {
         "club": "Nouveau Monde",
-        "titel": "MYR (Vernissage) + Osmosis + Afterparty by Emery",
-        "beginn": "2026-11-28T21:30+01:00",
-        "datum": "2026-11-28",
+        "titel": "Droogz Brigade + Kunsa",
+        "beginn": "2026-12-04T21:00+01:00",
+        "datum": "2026-12-04",
         "art": "konzert",
         "genres": [
-          "Electronic",
-          "Drum & Bass",
-          "Techno"
+          "Rap",
+          "Hip-Hop",
+          "Punk"
         ],
-        "link": "https://www.nouveaumonde.ch/agenda/myr-osmosis-emery/"
+        "link": "https://www.nouveaumonde.ch/agenda/droogz-brigade-kunsa/"
+      },
+      {
+        "club": "Nouveau Monde",
+        "titel": "Mat’Lab: Sativa Yiza, Shady & Mugabo",
+        "beginn": "2026-12-04T22:00+01:00",
+        "datum": "2026-12-04",
+        "art": "party",
+        "genres": [],
+        "link": "https://www.nouveaumonde.ch/agenda/matlab-sativa-yiza-shady-mugabo/"
+      }
+    ],
+    "2026-12-05": [
+      {
+        "club": "Dachstock",
+        "titel": "15 YEARS DUBTOPIA",
+        "beginn": "2026-12-05T22:30+01:00",
+        "datum": "2026-12-05",
+        "art": "party",
+        "genres": [
+          "Dub",
+          "Dubstep"
+        ],
+        "link": "https://dachstock.ch/events/05-12-2026-dubtopia"
+      },
+      {
+        "club": "Gaskessel",
+        "titel": "STROBO w/ CARGO (DE) , DJ Henk (DE) , 1luu",
+        "beginn": "2026-12-05T23:00+01:00",
+        "datum": "2026-12-05",
+        "art": "party",
+        "genres": [
+          "Trance",
+          "Hard House",
+          "Hard Trance"
+        ],
+        "link": "https://gaskessel.ch/programm/strobo-w-cargo-de-dj-henk-de-1luu/"
+      },
+      {
+        "club": "ISC",
+        "titel": "AKIRA & MIGUEL + Sarah El Hachimi",
+        "beginn": "2026-12-05T20:00+01:00",
+        "datum": "2026-12-05",
+        "art": "konzert",
+        "genres": [
+          "Latin",
+          "Experimental Hip-Hop",
+          "Flamenco"
+        ],
+        "link": "https://isc-club.ch/programm/akira/"
+      },
+      {
+        "club": "ISC",
+        "titel": "HEATWAVE",
+        "beginn": "2026-12-05T23:00+01:00",
+        "datum": "2026-12-05",
+        "art": "party",
+        "genres": [
+          "Afro",
+          "Hip Hop",
+          "Trap"
+        ],
+        "link": "https://isc-club.ch/programm/heatwave/"
+      },
+      {
+        "club": "Cafete",
+        "titel": "Famos175",
+        "beginn": "2026-12-05T23:00+01:00",
+        "datum": "2026-12-05",
+        "art": "party",
+        "genres": [
+          "Reggae Dub",
+          "Ragga",
+          "Drum'n'Bass"
+        ],
+        "link": "https://cafete.ch/"
+      },
+      {
+        "club": "Café Kairo",
+        "titel": "Issa Kouyaté Trio",
+        "beginn": "2026-12-05T21:00+01:00",
+        "datum": "2026-12-05",
+        "art": "konzert",
+        "genres": [
+          "Jazz",
+          "Indie",
+          "Afrobeat"
+        ],
+        "link": "https://www.cafe-kairo.ch/programm"
+      },
+      {
+        "club": "Bad Bonn",
+        "titel": "Dachs",
+        "beginn": "2026-12-05T20:00+01:00",
+        "datum": "2026-12-05",
+        "art": "konzert",
+        "genres": [
+          "Mundart",
+          "Pop",
+          "Jazz"
+        ],
+        "link": "https://club.badbonn.ch/archive/2026/dachs"
       }
     ]
   },
@@ -268,37 +276,37 @@
     },
     {
       "club": "Gaskessel",
-      "events": 54,
+      "events": 50,
       "ok": true,
       "fehler": null
     },
     {
       "club": "ISC",
-      "events": 21,
+      "events": 17,
       "ok": true,
       "fehler": null
     },
     {
       "club": "Rössli",
-      "events": 27,
+      "events": 24,
       "ok": true,
       "fehler": null
     },
     {
       "club": "Cafete",
-      "events": 13,
+      "events": 10,
       "ok": true,
       "fehler": null
     },
     {
       "club": "Café Kairo",
-      "events": 19,
+      "events": 15,
       "ok": true,
       "fehler": null
     },
     {
       "club": "PROGR",
-      "events": 49,
+      "events": 59,
       "ok": true,
       "fehler": null
     },
@@ -316,7 +324,7 @@
     },
     {
       "club": "Nouveau Monde",
-      "events": 50,
+      "events": 54,
       "ok": true,
       "fehler": null
     }

@@ -1,24 +1,11 @@
 {
-  "erstellt": "2026-11-30T16:22+01:00",
+  "erstellt": "2026-12-04T06:09+01:00",
   "wochenende": {
     "von": "2026-12-03",
     "bis": "2026-12-05"
   },
   "abende": {
     "2026-12-03": [
-      {
-        "club": "Rössli",
-        "titel": "Patchwork – Sassy J, Fatima",
-        "beginn": "2026-12-03T21:00+01:00",
-        "datum": "2026-12-03",
-        "art": "party",
-        "genres": [
-          "Funk",
-          "House",
-          "R'n'B"
-        ],
-        "link": "https://www.souslepont-roessli.ch/events/patchwork-sassy-j-fatima/"
-      },
       {
         "club": "Cafete",
         "titel": "Tanzbär",
@@ -30,15 +17,6 @@
           "Acid"
         ],
         "link": "https://cafete.ch/"
-      },
-      {
-        "club": "PROGR Aula",
-        "titel": "Nouvel Ensemble Contemporain (NEC) - SOUFFLE PLUS FORT !",
-        "beginn": "2026-12-03T20:00+01:00",
-        "datum": "2026-12-03",
-        "art": "konzert",
-        "genres": [],
-        "link": "https://www.progr.ch/de/agenda/nouvel-ensemble-contemporain-nec-souffle-plus-fort-8405/"
       }
     ],
     "2026-12-04": [
@@ -116,16 +94,13 @@
         "link": "https://www.cafe-kairo.ch/programm"
       },
       {
-        "club": "PROGR Atelier 363",
-        "titel": "UMS'nJIP - X-mas SONGS",
+        "club": "PROGR Aula",
+        "titel": "SOMOS ORGANICOS",
         "beginn": "2026-12-04T20:00+01:00",
         "datum": "2026-12-04",
         "art": "konzert",
-        "genres": [
-          "Electronic",
-          "Ambient"
-        ],
-        "link": "https://www.progr.ch/de/agenda/ums-njip-x-mas-songs-8873/"
+        "genres": [],
+        "link": "https://www.progr.ch/de/agenda/somos-organicos-8918/"
       },
       {
         "club": "Atelier 363 (PROGR)",
@@ -138,6 +113,19 @@
           "Ambient"
         ],
         "link": "https://www.progr.ch/de/agenda/ums-njip-x-mas-songs-atelierkonzert-8641/"
+      },
+      {
+        "club": "Das Lehrerzimmer (PROGR)",
+        "titel": "Disco Inferno!",
+        "beginn": "2026-12-04T22:00+01:00",
+        "datum": "2026-12-04",
+        "art": "konzert",
+        "genres": [
+          "Disco",
+          "Pop",
+          "Indie"
+        ],
+        "link": "https://www.progr.ch/de/agenda/disco-inferno-8912/"
       },
       {
         "club": "Bad Bonn",
@@ -154,24 +142,14 @@
       {
         "club": "Nouveau Monde",
         "titel": "Droogz Brigade + Kunsa",
-        "beginn": "2026-12-04T21:00+01:00",
+        "beginn": "2026-12-04T20:30+01:00",
         "datum": "2026-12-04",
         "art": "konzert",
         "genres": [
           "Rap",
-          "Hip-Hop",
-          "Punk"
+          "Hip-Hop"
         ],
         "link": "https://www.nouveaumonde.ch/agenda/droogz-brigade-kunsa/"
-      },
-      {
-        "club": "Nouveau Monde",
-        "titel": "Mat’Lab: Sativa Yiza, Shady & Mugabo",
-        "beginn": "2026-12-04T22:00+01:00",
-        "datum": "2026-12-04",
-        "art": "party",
-        "genres": [],
-        "link": "https://www.nouveaumonde.ch/agenda/matlab-sativa-yiza-shady-mugabo/"
       }
     ],
     "2026-12-05": [
@@ -202,7 +180,7 @@
       },
       {
         "club": "ISC",
-        "titel": "AKIRA & MIGUEL + Sarah El Hachimi",
+        "titel": "AKIRA & MIGUEL + Sarah El Hachimi & Dshamilja Kalt",
         "beginn": "2026-12-05T20:00+01:00",
         "datum": "2026-12-05",
         "art": "konzert",
@@ -253,6 +231,19 @@
         "link": "https://www.cafe-kairo.ch/programm"
       },
       {
+        "club": "PROGR Aula",
+        "titel": "Grosser Bal Folk im PROGR",
+        "beginn": "2026-12-05T18:00+01:00",
+        "datum": "2026-12-05",
+        "art": "konzert",
+        "genres": [
+          "Folk",
+          "Jazz",
+          "Klassik"
+        ],
+        "link": "https://www.progr.ch/de/agenda/grosser-bal-folk-im-progr-8915/"
+      },
+      {
         "club": "Bad Bonn",
         "titel": "Dachs",
         "beginn": "2026-12-05T20:00+01:00",
@@ -276,19 +267,19 @@
     },
     {
       "club": "Gaskessel",
-      "events": 50,
+      "events": 53,
       "ok": true,
       "fehler": null
     },
     {
       "club": "ISC",
-      "events": 17,
+      "events": 21,
       "ok": true,
       "fehler": null
     },
     {
       "club": "Rössli",
-      "events": 24,
+      "events": 22,
       "ok": true,
       "fehler": null
     },
@@ -300,19 +291,19 @@
     },
     {
       "club": "Café Kairo",
-      "events": 15,
+      "events": 14,
       "ok": true,
       "fehler": null
     },
     {
       "club": "PROGR",
-      "events": 59,
+      "events": 54,
       "ok": true,
       "fehler": null
     },
     {
       "club": "Bad Bonn",
-      "events": 22,
+      "events": 23,
       "ok": true,
       "fehler": null
     },
@@ -324,7 +315,7 @@
     },
     {
       "club": "Nouveau Monde",
-      "events": 54,
+      "events": 53,
       "ok": true,
       "fehler": null
     }

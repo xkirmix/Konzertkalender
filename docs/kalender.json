@@ -1,262 +1,251 @@
 {
-  "erstellt": "2026-12-07T16:13+01:00",
+  "erstellt": "2026-12-14T21:48+01:00",
   "wochenende": {
-    "von": "2026-12-10",
-    "bis": "2026-12-12"
+    "von": "2026-12-17",
+    "bis": "2026-12-19"
   },
   "abende": {
-    "2026-12-10": [
-      {
-        "club": "Gaskessel",
-        "titel": "Florian Paul & die Kapelle der letzten Hoffnung (DE)",
-        "beginn": "2026-12-10T19:00+01:00",
-        "datum": "2026-12-10",
-        "art": "konzert",
-        "genres": [
-          "Tanzbare Melancholie"
-        ],
-        "link": "https://gaskessel.ch/programm/florian-paul-die-kapelle-der-letzten-hoffnung/"
-      },
-      {
-        "club": "Rössli",
-        "titel": "Plattentaufe «LG usem Loch» – es nervt langsam, Lisheva, ®iginal ©opy",
-        "beginn": "2026-12-10T21:00+01:00",
-        "datum": "2026-12-10",
-        "art": "konzert",
-        "genres": [
-          "Bass",
-          "Erzählpop",
-          "Hyperpop"
-        ],
-        "link": "https://www.souslepont-roessli.ch/events/lg-usem-loch-es-nervt-langsam/"
-      },
+    "2026-12-17": [
       {
         "club": "Cafete",
         "titel": "Tanzbär",
-        "beginn": "2026-12-10T23:30+01:00",
-        "datum": "2026-12-10",
+        "beginn": "2026-12-17T23:30+01:00",
+        "datum": "2026-12-17",
         "art": "party",
         "genres": [
-          "Drum'n'Bass",
-          "Neurofunk",
-          "Jungle"
-        ],
-        "link": "https://cafete.ch/"
-      },
-      {
-        "club": "PROGR Aula",
-        "titel": "Gränzgängig – Volksmusik auf neuen Wegen: Viertaktmotor mit Matto Kämpf",
-        "beginn": "2026-12-10T20:00+01:00",
-        "datum": "2026-12-10",
-        "art": "konzert",
-        "genres": [
-          "Volksmusik",
-          "Experimental",
-          "Improvisation"
-        ],
-        "link": "https://www.progr.ch/de/agenda/graenzgaengig-volksmusik-auf-neuen-wegen-viertaktmotor-mit-matto-kaempf-8415/"
-      },
-      {
-        "club": "Atelier 363 (PROGR)",
-        "titel": "UMS’nJIP – A Christmas Carol – Atelierkonzert",
-        "beginn": "2026-12-10T20:00+01:00",
-        "datum": "2026-12-10",
-        "art": "konzert",
-        "genres": [
-          "Electronic"
-        ],
-        "link": "https://www.progr.ch/de/agenda/ums-njip-a-christmas-carol-atelierkonzert-8642/"
-      }
-    ],
-    "2026-12-11": [
-      {
-        "club": "Dachstock",
-        "titel": "20 SOMETHING CLUB TOUR",
-        "beginn": "2026-12-11T21:00+01:00",
-        "datum": "2026-12-11",
-        "art": "konzert",
-        "genres": [
-          "Pop",
-          "Indie"
-        ],
-        "link": "https://dachstock.ch/events/11-12-2026-leila"
-      },
-      {
-        "club": "Gaskessel",
-        "titel": "MAKINA",
-        "beginn": "2026-12-11T23:00+01:00",
-        "datum": "2026-12-11",
-        "art": "party",
-        "genres": [
-          "Techno",
-          "Trance",
-          "Makina"
-        ],
-        "link": "https://gaskessel.ch/programm/makina-w-maebe-alehop-hangarhausi/"
-      },
-      {
-        "club": "ISC",
-        "titel": "Q Calor",
-        "beginn": "2026-12-11T23:00+01:00",
-        "datum": "2026-12-11",
-        "art": "party",
-        "genres": [
-          "Reggeaton",
-          "Dancehall",
-          "Baile Funk"
-        ],
-        "link": "https://isc-club.ch/programm/q-calor/"
-      },
-      {
-        "club": "Cafete",
-        "titel": "Cafete goes Garage",
-        "beginn": "2026-12-11T21:30+01:00",
-        "datum": "2026-12-11",
-        "art": "konzert",
-        "genres": [
-          "Eisbär-Punk",
-          "Eisfeld-Pop"
-        ],
-        "link": "https://cafete.ch/"
-      },
-      {
-        "club": "Cafete",
-        "titel": "In der Kiste",
-        "beginn": "2026-12-11T23:59+01:00",
-        "datum": "2026-12-11",
-        "art": "party",
-        "genres": [
-          "Melodic Techno",
-          "Downtempo",
-          "Techno"
-        ],
-        "link": "https://cafete.ch/"
-      },
-      {
-        "club": "Nouveau Monde",
-        "titel": "Club Dance Connection",
-        "beginn": "2026-12-11T22:00+01:00",
-        "datum": "2026-12-11",
-        "art": "konzert",
-        "genres": [
-          "House"
-        ],
-        "link": "https://www.nouveaumonde.ch/agenda/club-dance-connection-2026/"
-      }
-    ],
-    "2026-12-12": [
-      {
-        "club": "Dachstock",
-        "titel": "Wakanda Beats",
-        "beginn": "2026-12-12T23:00+01:00",
-        "datum": "2026-12-12",
-        "art": "party",
-        "genres": [
-          "Afrobeats",
-          "Amapiano",
-          "Dancehall"
-        ],
-        "link": "https://dachstock.ch/events/12-12-2026-wakanda-beats"
-      },
-      {
-        "club": "Gaskessel",
-        "titel": "Back to the 80's",
-        "beginn": "2026-12-12T22:00+01:00",
-        "datum": "2026-12-12",
-        "art": "konzert",
-        "genres": [
-          "80's",
-          "Pop"
-        ],
-        "link": "https://gaskessel.ch/programm/back-to-the-80s-dez-26/"
-      },
-      {
-        "club": "ISC",
-        "titel": "Ikan Hyu + HOMEMADE ISCREAM",
-        "beginn": "2026-12-12T20:00+01:00",
-        "datum": "2026-12-12",
-        "art": "konzert",
-        "genres": [
-          "Elastic Plastic Space Power Gangster Future Pop"
-        ],
-        "link": "https://isc-club.ch/programm/ikan-hyu/"
-      },
-      {
-        "club": "ISC",
-        "titel": "DON’T STOP MAKE IT POP – 2010er Soliparty",
-        "beginn": "2026-12-12T23:00+01:00",
-        "datum": "2026-12-12",
-        "art": "party",
-        "genres": [
-          "Pop",
-          "EDM",
-          "Hip Hop"
-        ],
-        "link": "https://isc-club.ch/programm/lol-die-2010er-party-by-wildreis-2/"
-      },
-      {
-        "club": "Cafete",
-        "titel": "Nasty Bites",
-        "beginn": "2026-12-12T21:30+01:00",
-        "datum": "2026-12-12",
-        "art": "konzert",
-        "genres": [
-          "Hardcore",
-          "Hardcore Punk"
-        ],
-        "link": "https://cafete.ch/"
-      },
-      {
-        "club": "Cafete",
-        "titel": "Psy Night",
-        "beginn": "2026-12-12T23:59+01:00",
-        "datum": "2026-12-12",
-        "art": "party",
-        "genres": [
-          "Psy Prog",
-          "Forest",
-          "Dark Psy"
+          "Tech House",
+          "Detroit",
+          "Electronica"
         ],
         "link": "https://cafete.ch/"
       },
       {
         "club": "Café Kairo",
-        "titel": "Binary Sunset + Zart",
-        "beginn": "2026-12-12T21:00+01:00",
-        "datum": "2026-12-12",
+        "titel": "ABGESAGT: Lisa Jenny & Lukas Briner",
+        "beginn": "2026-12-17T21:00+01:00",
+        "datum": "2026-12-17",
         "art": "konzert",
         "genres": [
-          "Pop",
-          "Rock",
-          "Shoegaze"
+          "Improvisation"
         ],
         "link": "https://www.cafe-kairo.ch/programm"
       },
       {
-        "club": "Bad Bonn",
-        "titel": "Chris Imler, Elie, Iglootart",
-        "beginn": "2026-12-12T20:00+01:00",
-        "datum": "2026-12-12",
-        "art": "party",
+        "club": "PROGR Kleine Bühne",
+        "titel": "Embodied Soundscapes – False Relationships and the Extended Endings Ensemble",
+        "beginn": "2026-12-17T20:00+01:00",
+        "datum": "2026-12-17",
+        "art": "konzert",
         "genres": [
-          "Noise",
-          "Punk",
-          "Techno"
+          "Electronic"
         ],
-        "link": "https://club.badbonn.ch/archive/2026/chris-imler-elie-iglooart"
+        "link": "https://www.progr.ch/de/agenda/embodied-soundscapes-nfalse-relationships-and-the-extended-endings-ensemble-8921/"
+      },
+      {
+        "club": "Bad Bonn",
+        "titel": "Downtown Boys, ecyce",
+        "beginn": "2026-12-17T20:30+01:00",
+        "datum": "2026-12-17",
+        "art": "konzert",
+        "genres": [
+          "Shoegaze",
+          "Rock"
+        ],
+        "link": "https://club.badbonn.ch/archive/2026/downtown-boys"
       },
       {
         "club": "Nouveau Monde",
-        "titel": "What the Fuzz ?! Gros Coeur + CHAUFAU + The Attycs",
-        "beginn": "2026-12-12T20:00+01:00",
-        "datum": "2026-12-12",
+        "titel": "SOLD OUT ! The Young Gods + DJ S'il vient",
+        "beginn": "2026-12-17T19:30+01:00",
+        "datum": "2026-12-17",
         "art": "konzert",
         "genres": [
-          "Psych",
-          "Garage",
-          "Doom"
+          "Noise",
+          "Rock",
+          "Electronic"
         ],
-        "link": "https://www.nouveaumonde.ch/agenda/what-the-fuzz-gros-coeur/"
+        "link": "https://www.nouveaumonde.ch/agenda/the-young-gods-dj-sil-vient/"
+      }
+    ],
+    "2026-12-18": [
+      {
+        "club": "Dachstock",
+        "titel": "Wanna Be - Vol.8 Jingle Bells",
+        "beginn": "2026-12-18T23:00+01:00",
+        "datum": "2026-12-18",
+        "art": "party",
+        "genres": [
+          "Hits",
+          "90s",
+          "80s"
+        ],
+        "link": "https://dachstock.ch/events/18-12-2026-wanna-be-jingle-bells"
+      },
+      {
+        "club": "Gaskessel",
+        "titel": "Queer Underground Movement Night",
+        "beginn": "2026-12-18T23:00+01:00",
+        "datum": "2026-12-18",
+        "art": "party",
+        "genres": [
+          "Techno",
+          "House",
+          "Lgbtqia+"
+        ],
+        "link": "https://gaskessel.ch/programm/queer-underground-movement-night-w-unnova-b2b-popy-caste-clausette-moude-e/"
+      },
+      {
+        "club": "ISC",
+        "titel": "Chocolate From Kingston",
+        "beginn": "2026-12-18T23:00+01:00",
+        "datum": "2026-12-18",
+        "art": "party",
+        "genres": [
+          "Dancehall",
+          "Reggae",
+          "Ragga"
+        ],
+        "link": "https://isc-club.ch/programm/chocolate-from-kingston/"
+      },
+      {
+        "club": "Cafete",
+        "titel": "Hyperfiak x Brainwaves",
+        "beginn": "2026-12-18T23:00+01:00",
+        "datum": "2026-12-18",
+        "art": "party",
+        "genres": [
+          "UK Bass",
+          "Ghetto",
+          "Jungle"
+        ],
+        "link": "https://cafete.ch/"
+      },
+      {
+        "club": "progr_013, EG West 013",
+        "titel": "Flowers We Are / Gaudenz Badrutt & Ilia Belorukov",
+        "beginn": "2026-12-18T20:00+01:00",
+        "datum": "2026-12-18",
+        "art": "konzert",
+        "genres": [
+          "Improvisation",
+          "Electronic",
+          "Klassik"
+        ],
+        "link": "https://www.progr.ch/de/agenda/flowers-we-are-gaudenz-badrutt-ilia-belorukov-8886/"
+      },
+      {
+        "club": "PROGR Aula",
+        "titel": "Salsa im Progr",
+        "beginn": "2026-12-18T21:30+01:00",
+        "datum": "2026-12-18",
+        "art": "party",
+        "genres": [],
+        "link": "https://www.progr.ch/de/agenda/salsa-im-progr-8098/"
+      },
+      {
+        "club": "Nouveau Monde",
+        "titel": "Cheese Suze Christ Party vol. 2",
+        "beginn": "2026-12-18T22:00+01:00",
+        "datum": "2026-12-18",
+        "art": "konzert",
+        "genres": [],
+        "link": "https://www.nouveaumonde.ch/agenda/cheese-suze-christ-party-vol-2/"
+      }
+    ],
+    "2026-12-19": [
+      {
+        "club": "Dachstock",
+        "titel": "Darkside",
+        "beginn": "2026-12-19T23:00+01:00",
+        "datum": "2026-12-19",
+        "art": "party",
+        "genres": [
+          "Drum and Bass"
+        ],
+        "link": "https://dachstock.ch/events/19-12-2026-darkside"
+      },
+      {
+        "club": "Gaskessel",
+        "titel": "Vielseitig",
+        "beginn": "2026-12-19T20:00+01:00",
+        "datum": "2026-12-19",
+        "art": "party",
+        "genres": [
+          "Rap",
+          "Hip-Hop",
+          "Techno"
+        ],
+        "link": "https://gaskessel.ch/programm/vielseitig/"
+      },
+      {
+        "club": "ISC",
+        "titel": "Banza & Crew präsentieren: Velvet Heat",
+        "beginn": "2026-12-19T21:00+01:00",
+        "datum": "2026-12-19",
+        "art": "party",
+        "genres": [
+          "Drag & Dance"
+        ],
+        "link": "https://isc-club.ch/programm/banza-crew-praesentieren-velvet-heat/"
+      },
+      {
+        "club": "Cafete",
+        "titel": "Sonic View",
+        "beginn": "2026-12-19T23:00+01:00",
+        "datum": "2026-12-19",
+        "art": "party",
+        "genres": [
+          "Minimal",
+          "House",
+          "Tech House"
+        ],
+        "link": "https://cafete.ch/"
+      },
+      {
+        "club": "Café Kairo",
+        "titel": "Cloks Tik",
+        "beginn": "2026-12-19T21:00+01:00",
+        "datum": "2026-12-19",
+        "art": "konzert",
+        "genres": [
+          "Electronic",
+          "Rock",
+          "Jazz"
+        ],
+        "link": "https://www.cafe-kairo.ch/programm"
+      },
+      {
+        "club": "Das Lehrerzimmer (PROGR)",
+        "titel": "Tropicália No.6: X-Mas w/Bacalhau 3000",
+        "beginn": "2026-12-19T22:00+01:00",
+        "datum": "2026-12-19",
+        "art": "konzert",
+        "genres": [
+          "Disco"
+        ],
+        "link": "https://www.progr.ch/de/agenda/tropicalia-no-6-x-mas-w-bacalhau-3000-8939/"
+      },
+      {
+        "club": "Bad Bonn",
+        "titel": "Souvenirs, Bis d’Ohre lüte #2 - Badnix, Rahel zosso, Dukke",
+        "beginn": "2026-12-19T20:00+01:00",
+        "datum": "2026-12-19",
+        "art": "party",
+        "genres": [
+          "Drum & Bass"
+        ],
+        "link": "https://club.badbonn.ch/archive/2026/souvenirs-bis-d-ohre-lute-2"
+      },
+      {
+        "club": "Nouveau Monde",
+        "titel": "Lip Sync Challenge by LADY DISCO BALL + Edgar La Nuit + The Bad Binches",
+        "beginn": "2026-12-19T20:00+01:00",
+        "datum": "2026-12-19",
+        "art": "konzert",
+        "genres": [
+          "Disco"
+        ],
+        "link": "https://www.nouveaumonde.ch/agenda/lip-sync-challenge-by-lady-disco-ball-edgar-la-nuit-the-bad-binches/"
       }
     ]
   },
@@ -269,7 +258,7 @@
     },
     {
       "club": "Gaskessel",
-      "events": 50,
+      "events": 47,
       "ok": true,
       "fehler": null
     },
@@ -287,19 +276,19 @@
     },
     {
       "club": "Cafete",
-      "events": 11,
+      "events": 9,
       "ok": true,
       "fehler": null
     },
     {
       "club": "Café Kairo",
-      "events": 16,
+      "events": 15,
       "ok": true,
       "fehler": null
     },
     {
       "club": "PROGR",
-      "events": 54,
+      "events": 36,
       "ok": true,
       "fehler": null
     },
@@ -317,7 +306,7 @@
     },
     {
       "club": "Nouveau Monde",
-      "events": 51,
+      "events": 49,
       "ok": true,
       "fehler": null
     }

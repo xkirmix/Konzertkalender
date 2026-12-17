@@ -1,5 +1,5 @@
 {
-  "erstellt": "2026-12-14T21:48+01:00",
+  "erstellt": "2026-12-17T11:55+01:00",
   "wochenende": {
     "von": "2026-12-17",
     "bis": "2026-12-19"
@@ -62,7 +62,7 @@
         "genres": [
           "Noise",
           "Rock",
-          "Electronic"
+          "Psychedelic"
         ],
         "link": "https://www.nouveaumonde.ch/agenda/the-young-gods-dj-sil-vient/"
       }
@@ -258,7 +258,7 @@
     },
     {
       "club": "Gaskessel",
-      "events": 47,
+      "events": 48,
       "ok": true,
       "fehler": null
     },
@@ -270,31 +270,31 @@
     },
     {
       "club": "Rössli",
-      "events": 23,
+      "events": 21,
       "ok": true,
       "fehler": null
     },
     {
       "club": "Cafete",
-      "events": 9,
+      "events": 10,
       "ok": true,
       "fehler": null
     },
     {
       "club": "Café Kairo",
-      "events": 15,
+      "events": 14,
       "ok": true,
       "fehler": null
     },
     {
       "club": "PROGR",
-      "events": 36,
+      "events": 30,
       "ok": true,
       "fehler": null
     },
     {
       "club": "Bad Bonn",
-      "events": 23,
+      "events": 24,
       "ok": true,
       "fehler": null
     },
@@ -306,7 +306,7 @@
     },
     {
       "club": "Nouveau Monde",
-      "events": 49,
+      "events": 53,
       "ok": true,
       "fehler": null
     }

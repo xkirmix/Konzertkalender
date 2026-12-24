@@ -1,23 +1,11 @@
 {
-  "erstellt": "2026-12-21T12:46+01:00",
+  "erstellt": "2026-12-24T12:25+01:00",
   "wochenende": {
     "von": "2026-12-24",
     "bis": "2026-12-26"
   },
   "abende": {
     "2026-12-24": [
-      {
-        "club": "ISC",
-        "titel": "El Party Me Llama – Last Christmas",
-        "beginn": "2026-12-24T23:00+01:00",
-        "datum": "2026-12-24",
-        "art": "party",
-        "genres": [
-          "Reggaeton",
-          "Baile Funk"
-        ],
-        "link": "https://isc-club.ch/programm/elpartymellama-last-christmas/"
-      },
       {
         "club": "Cafete",
         "titel": "Tanzbär – X-mas Special",
@@ -98,18 +86,6 @@
         "link": "https://gaskessel.ch/programm/zero-zero-dez-2026/"
       },
       {
-        "club": "ISC",
-        "titel": "90ies – Rhythm Of The Night",
-        "beginn": "2026-12-26T23:00+01:00",
-        "datum": "2026-12-26",
-        "art": "party",
-        "genres": [
-          "Strictly 90ies",
-          "Eurodance"
-        ],
-        "link": "https://isc-club.ch/programm/90ies-rhythm-of-the-night-3/"
-      },
-      {
         "club": "Cafete",
         "titel": "Skeleton Night – Stephans Edition",
         "beginn": "2026-12-26T23:00+01:00",
@@ -133,37 +109,37 @@
     },
     {
       "club": "Gaskessel",
-      "events": 47,
+      "events": 48,
       "ok": true,
       "fehler": null
     },
     {
       "club": "ISC",
-      "events": 16,
-      "ok": true,
-      "fehler": null
+      "events": 0,
+      "ok": false,
+      "fehler": "PageFetchError: https://isc-club.ch/: HTTPSConnectionPool(host='isc-club.ch', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='isc-club.ch', port=443) at 0x7f141c9e51c0>, 'Connection to isc-club.ch timed out. (connect timeout=25.0)'))"
     },
     {
       "club": "Rössli",
-      "events": 20,
-      "ok": true,
-      "fehler": null
+      "events": 0,
+      "ok": false,
+      "fehler": "PageFetchError: https://www.souslepont-roessli.ch/: HTTPSConnectionPool(host='www.souslepont-roessli.ch', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.souslepont-roessli.ch', port=443) at 0x7f141c9e5d60>, 'Connection to www.souslepont-roessli.ch timed out. (connect timeout=25.0)'))"
     },
     {
       "club": "Cafete",
-      "events": 8,
+      "events": 9,
       "ok": true,
       "fehler": null
     },
     {
       "club": "Café Kairo",
-      "events": 12,
-      "ok": true,
-      "fehler": null
+      "events": 0,
+      "ok": false,
+      "fehler": "PageFetchError: https://www.cafe-kairo.ch/programm: 403 Client Error: Forbidden for url: https://www.cafe-kairo.ch/programm"
     },
     {
       "club": "PROGR",
-      "events": 24,
+      "events": 23,
       "ok": true,
       "fehler": null
     },
@@ -181,7 +157,7 @@
     },
     {
       "club": "Nouveau Monde",
-      "events": 53,
+      "events": 50,
       "ok": true,
       "fehler": null
     }

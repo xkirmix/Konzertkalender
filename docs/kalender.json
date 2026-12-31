@@ -1,5 +1,5 @@
 {
-  "erstellt": "2026-12-28T14:00+01:00",
+  "erstellt": "2026-12-31T13:12+01:00",
   "wochenende": {
     "von": "2026-12-31",
     "bis": "2027-01-02"
@@ -42,6 +42,19 @@
         "link": "https://www.souslepont-roessli.ch/events/soulivester-deejayhut-1luu-ts-kalashni-dj-tortuga-2/"
       },
       {
+        "club": "PROGR Turnhalle",
+        "titel": "PROGR SILVESTER w/ NINA POWLEE - KID SILLY - SIR SUPER SMART",
+        "beginn": "2026-12-31T23:00+01:00",
+        "datum": "2026-12-31",
+        "art": "konzert",
+        "genres": [
+          "Hip-Hop",
+          "Pop",
+          "R&B"
+        ],
+        "link": "https://www.progr.ch/de/agenda/progr-silvester-w-nina-powlee-kid-silly-sir-super-smart-8829/"
+      },
+      {
         "club": "Bad Bonn",
         "titel": "The Doorknobs, Baffo d‘Oro, Godasse Dj-set, Plafond Caviar, Sylek, G.A.P.",
         "beginn": "2026-12-31T18:00+01:00",
@@ -60,8 +73,8 @@
         "art": "konzert",
         "genres": [
           "Disco",
-          "Punk",
-          "Chanson"
+          "Hardcore",
+          "Wave"
         ],
         "link": "https://www.nouveaumonde.ch/agenda/nouvel-an/"
       }
@@ -84,31 +97,31 @@
     },
     {
       "club": "ISC",
-      "events": 14,
+      "events": 17,
       "ok": true,
       "fehler": null
     },
     {
       "club": "Rössli",
-      "events": 21,
+      "events": 20,
       "ok": true,
       "fehler": null
     },
     {
       "club": "Cafete",
-      "events": 8,
+      "events": 9,
       "ok": true,
       "fehler": null
     },
     {
       "club": "Café Kairo",
-      "events": 10,
+      "events": 13,
       "ok": true,
       "fehler": null
     },
     {
       "club": "PROGR",
-      "events": 28,
+      "events": 29,
       "ok": true,
       "fehler": null
     },
@@ -126,7 +139,7 @@
     },
     {
       "club": "Nouveau Monde",
-      "events": 50,
+      "events": 51,
       "ok": true,
       "fehler": null
     }
